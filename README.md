@@ -1,2 +1,2 @@
 # Kasssoft
-Software Engineer @servisniyi| 
+Software Engineer @servisniyi
